@@ -16,4 +16,4 @@ Now, if your version is 4.2.2 >= head to the Weston section, otherwise, FRT is t
 
 Weston (Page is not ready)
 
-[FRT](https://github.com/Doronimmo/GodotPorts/wiki/Godot-Versions-%E2%80%90-frt)
+[FRT](https://github.com/Damian2809/GodotPorts/wiki/Godot-Ports-%E2%80%90-FRT)
